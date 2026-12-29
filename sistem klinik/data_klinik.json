@@ -1,0 +1,48 @@
+{
+  "patients": [],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "dr. Nadia Putri",
+      "specialty": "Dokter Umum",
+      "schedule": "Senin-Jumat, 08.00-14.00"
+    },
+    {
+      "id": 2,
+      "name": "dr. Raka Pratama",
+      "specialty": "Dokter Anak",
+      "schedule": "Senin-Rabu, 09.00-13.00"
+    },
+    {
+      "id": 3,
+      "name": "dr. Salsabila",
+      "specialty": "Dokter Gigi",
+      "schedule": "Selasa-Sabtu, 10.00-16.00"
+    }
+  ],
+  "visits": [],
+  "medicines": [
+    {
+      "id": 1,
+      "name": "Paracetamol 500 mg",
+      "stock": 100,
+      "unit": "tablet",
+      "category": "Tablet"
+    },
+    {
+      "id": 2,
+      "name": "Vitamin C",
+      "stock": 60,
+      "unit": "tablet",
+      "category": "Vitamin"
+    },
+    {
+      "id": 3,
+      "name": "Oralit",
+      "stock": 40,
+      "unit": "sachet",
+      "category": "Obat cair"
+    }
+  ],
+  "dispensing": []
+}

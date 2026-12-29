@@ -1,0 +1,118 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "name": "afifah fitri rahmawati",
+      "nik": "217109 234506 0006",
+      "gender": "Perempuan",
+      "phone": "089765431295",
+      "birth": "2006-10-25",
+      "address": "jl. kenanga"
+    },
+    {
+      "id": 2,
+      "name": "muhammad rifa'i",
+      "nik": "217109 654305 0005",
+      "gender": "Laki-laki",
+      "phone": "0821 9876 2341",
+      "birth": "2005 12 25",
+      "address": "jl. kamboja"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "dr. Nadia Putri",
+      "specialty": "Dokter Umum",
+      "schedule": "Senin–Jumat · 08.00–14.00"
+    },
+    {
+      "id": 2,
+      "name": "dr. Raka Pratama",
+      "specialty": "Dokter Anak",
+      "schedule": "Senin–Rabu · 09.00–13.00"
+    },
+    {
+      "id": 3,
+      "name": "dr. Salsabila",
+      "specialty": "Dokter Gigi",
+      "schedule": "Selasa–Sabtu · 10.00–16.00"
+    }
+  ],
+  "visits": [
+    {
+      "id": 1,
+      "patient_name": "afifah fitri rahmawati",
+      "doctor_name": "dr. Salsabila",
+      "date": "2026-12-20",
+      "time": "10:30",
+      "complaint": "cabut gigi",
+      "queue": "A-001",
+      "status": "Menunggu"
+    },
+    {
+      "id": 2,
+      "patient_name": "afifah fitri rahmawati",
+      "doctor_name": "dr. Nadia Putri",
+      "date": "2026-12-17",
+      "time": "08:50",
+      "complaint": "nyeri kepala",
+      "queue": "A-001",
+      "status": "Menunggu"
+    }
+  ],
+  "medicines": [
+    {
+      "id": 1,
+      "name": "Paracetamol 500 mg",
+      "category": "Tablet",
+      "stock": 99,
+      "unit": "tablet"
+    },
+    {
+      "id": 2,
+      "name": "Vitamin C",
+      "category": "Vitamin",
+      "stock": 60,
+      "unit": "tablet"
+    },
+    {
+      "id": 3,
+      "name": "Oralit",
+      "category": "Obat cair",
+      "stock": 40,
+      "unit": "sachet"
+    },
+    {
+      "id": 4,
+      "name": "antibiotik",
+      "category": "",
+      "stock": 100,
+      "unit": "sirup"
+    }
+  ],
+  "dispensing": [
+    {
+      "date": "2026-12-17 08:43",
+      "patient": "afifah fitri rahmawati",
+      "medicine": "Paracetamol 500 mg",
+      "qty": "1 tablet",
+      "notes": ""
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "invoice": "INV-20261217-0001",
+      "date": "2026-12-17 09:15",
+      "patient": "muhammad rifa'i",
+      "patient_id": 2,
+      "service": "Konsultasi dokter",
+      "description": "membayar konsultasi",
+      "amount": 45000,
+      "method": "QRIS",
+      "notes": "",
+      "status": "Lunas"
+    }
+  ]
+}
